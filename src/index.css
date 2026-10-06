@@ -1,0 +1,141 @@
+
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-mauve-400 text-white text-center;
+  }
+
+  h1 {
+    @apply text-6xl font-bold;
+  }
+
+  p {
+    @apply text-base;
+  }
+
+  button {
+    @apply px-8 py-2 bg-mist-50 hover:bg-mist-400 hover:outline-mist-500 text-black rounded-lg outline-1 outline-mist-100;
+  }
+
+  input {
+    @apply bg-mist-200 hover:bg-mist-300 rounded-md px-2 outline-1 outline-mist-300 hover:outline-mist-400 text-black;
+  }
+
+  input::placeholder {
+    @apply text-slate-600;
+  }
+
+  a {
+    @apply hover:text-mist-500;
+  }
+
+  h2 {
+  @apply text-2xl font-semibold;
+}
+
+input,
+select {
+  @apply bg-mist-200 hover:bg-mist-300 rounded-md px-2 outline-1 outline-mist-300 hover:outline-mist-400 text-black;
+}
+
+}
+
+@layer components {
+
+    .middle-form-with-bg {
+    @apply flex w-full max-w-sm flex-col gap-4 rounded-xl border border-mauve-500 bg-mauve-700 p-8;
+  }
+
+  .page-center {
+  @apply flex min-h-screen items-center justify-center;
+}
+  /* Page shell: full width, top-aligned, consistent padding */
+  .page {
+    @apply mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-8 sm:px-8 bg-mauve-800;
+  }
+
+  /* Title on the left, primary action on the right */
+  .page-header {
+    @apply flex flex-wrap items-end justify-between gap-4;
+  }
+
+  .page-title {
+    @apply text-3xl font-semibold;
+  }
+
+  /* Table container: rounded outline, scrolls sideways on small screens */
+  .table-wrapper {
+    @apply w-full overflow-x-auto rounded-xl border border-mauve-700 bg-mauve-400;
+  }
+
+  .data-table {
+    @apply w-full border-collapse text-left text-sm;
+
+    thead {
+      @apply bg-mauve-500 text-xs uppercase tracking-wide text-gray-100;
+    }
+
+    th,
+    td {
+      @apply px-4 py-3;
+    }
+
+    tbody tr {
+      @apply border-t border-slate-700 transition-colors hover:bg-mauve-500/60;
+    }
+  }
+
+  /* Right-align numeric columns */
+  .cell-numeric {
+    @apply text-right tabular-nums;
+  }
+
+  /* Row buttons, slightly spaced apart */
+  .table-actions {
+    @apply flex justify-end gap-2;
+  }
+
+  /* Button variants (extend the global button style) */
+  .btn-sm {
+    @apply px-3 py-1 text-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-mist-400 hover:bg-mist-600 outline-mist-500 hover:outline-mist-700;
+  }
+
+  .btn-danger {
+    @apply bg-red-500/70 outline-red-600 hover:outline-red-800 hover:bg-red-700;
+  }
+
+  /* Pagination bar */
+  .pagination {
+    @apply flex items-center justify-center gap-4 text-sm text-gray-400;
+  }
+
+  /* Label + control stacked, left-aligned (body is text-center) */
+.form-field {
+  @apply flex flex-col gap-1 text-left;
+}
+
+.form-label {
+  @apply text-sm font-medium text-gray-100;
+}
+
+/* Cancel / Submit row, equal-width buttons */
+.form-actions {
+  @apply flex gap-2;
+
+  button {
+    @apply flex-1;
+  }
+}
+
+.form-error {
+  @apply text-red-300;
+}
+.modal-overlay {
+  @apply flex min-h-screen items-start justify-center px-4 pt-16 sm:pt-24;
+}
+}
